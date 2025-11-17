@@ -1,0 +1,1 @@
+Here you will find information about the hardware used in the game.
